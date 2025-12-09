@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <aside class="sidebar">
+        <h2 class="logo">Dashboard</h2>
+        <ul class="menu">
+            <li onclick="location.href='index.html'">Home</li>
+            <li onclick="location.href='users.html'">Users</li>
+            <li class="active" onclick="location.href='reports.html'">Reports</li>
+            <li onclick="location.href='settings.html'">Settings</li>
+            <li class="active" onclick="location.href='profile.html'">Profile</li>
+        </ul>
+    </aside>
+
+    <main class="main">
+        <header class="navbar">
+            <h1>Reports & Analytics</h1>
+            <button class="logout">Logout</button>
+        </header>
+
+        <!-- Report Cards -->
+        <section class="cards">
+            <div class="card">Monthly Users: <strong>450</strong></div>
+            <div class="card">Revenue Growth: <strong>₹65,000</strong></div>
+            <div class="card">Total Orders: <strong>1,200</strong></div>
+            <div class="card">Bounce Rate: <strong>12%</strong></div>
+        </section>
+
+        <!-- Chart Section -->
+        <section class="chart-section">
+            <h2>User Growth Chart</h2>
+            <canvas id="chart" width="600" height="300"></canvas>
+        </section>
+    </main>
+</div>
+
+<script src="report.js"></script>
+</body>
+</html>

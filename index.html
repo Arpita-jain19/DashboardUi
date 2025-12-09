@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h2 class="logo">Dashboard</h2>
+            <ul class="menu">
+                <li class="active">Home</li>
+                <li><a href="users.html">Users</a></li>
+    <li><a href="reports.html">Reports</a></li>
+    <li><a href="settings.html">Settings</a></li>
+    <li ><a href="profile.html">Profile</a></li>
+
+        </aside>
+        <main class="main">
+            <header class="navbar">
+                <h1>Welcome Back</h1>
+                <button class="logout">Logout</button>
+            </header>
+
+            <section class="cards">
+            <div class="card">Total Users: <strong>1200</strong></div>
+            <div class="card">Active Users: <strong>850</strong></div>
+            <div class="card">New Signups: <strong>50</strong></div>
+            <div class="card">Revenue: <strong>₹45,000</strong></div>
+            </section>
+
+             <!-- Table -->
+        <section class="table-section">
+            <h2>User List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="user-table">
+                    <!-- Dynamic rows from JS -->
+                </tbody>
+            </table>
+        </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>

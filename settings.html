@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <aside class="sidebar">
+        <h2 class="logo">Dashboard</h2>
+        <ul class="menu">
+            <li onclick="location.href='index.html'">Home</li>
+            <li onclick="location.href='users.html'">Users</li>
+            <li onclick="location.href='reports.html'">Reports</li>
+            <li class="active" onclick="location.href='settings.html'">Settings</li>
+            <li class="active" onclick="location.href='profile.html'">Profile</li>
+        </ul>
+    </aside>
+
+    <main class="main">
+        <header class="navbar">
+            <h1>Settings</h1>
+            <button class="logout">Logout</button>
+        </header>
+
+        <!-- Profile Settings Section -->
+        <section class="settings-section">
+            <h2>Profile Information</h2>
+            <form id="settings-form">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter name">
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter email">
+
+                <label>Phone</label>
+                <input type="text" id="phone" placeholder="Enter phone number">
+            </form>
+        </section>
+
+        <!-- Password Change -->
+        <section class="settings-section">
+            <h2>Change Password</h2>
+            <label>Current Password</label>
+            <input type="password" placeholder="Enter current password">
+
+            <label>New Password</label>
+            <input type="password" placeholder="Enter new password">
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm password">
+        </section>
+
+        <!-- Theme Toggle -->
+        <section class="settings-section">
+            <h2>Theme</h2>
+            <button id="toggle-theme" class="add-btn">Switch to Dark Mode</button>
+        </section>
+
+        <button class="save-btn">Save Changes</button>
+    </main>
+</div>
+
+<script src="settings.js"></script>
+</body>
+</html>

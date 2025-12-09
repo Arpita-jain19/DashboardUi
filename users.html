@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <aside class="sidebar">
+        <h2 class="logo">Dashboard</h2>
+        <ul class="menu">
+            <li onclick="location.href='index.html'">Home</li>
+            <li class="active" onclick="location.href='users.html'">Users</li>
+            <li onclick="location.href='reports.html'">Reports</li>
+            <li onclick="location.href='settings.html'">Settings</li>
+            <li class="active" onclick="location.href='profile.html'">Profile</li>
+        </ul>
+    </aside>
+
+    <main class="main">
+        <header class="navbar">
+            <h1>Users Management</h1>
+            <button class="logout">Logout</button>
+        </header>
+
+        <!-- Search Bar + Add User Button -->
+        <div class="actions">
+    <input type="text" id="search" placeholder="Search users…">
+    <button class="action-btn" id="add-user-btn">+ Add User</button>
+    <button class="action-btn" id="exportBtn">Export CSV</button>
+</div>
+
+        <div id="userModal" class="modal">
+    <div class="modal-content">
+        <h2>Add New User</h2>
+        <input type="text" id="name" placeholder="Enter name">
+        <input type="email" id="email" placeholder="Enter email">
+
+        <div class="modal-buttons">
+            <button id="saveBtn" class="save">Save</button>
+            <button id="closeModalBtn" class="cancel">Cancel</button>
+        </div>
+    </div>
+</div>
+
+        <!-- Users Table -->
+        <section class="table-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="users-table">
+                    <!-- JS dynamic rows -->
+                </tbody>
+            </table>
+        </section>
+        <div id="pagination-wrapper">
+    <button id="prev" class="page-btn">Prev</button>
+    
+    <div id="pageNumbers"></div>
+    
+    <button id="next" class="page-btn">Next</button>
+</div>
+
+
+        <!-- Edit User Modal -->
+<div id="edit-modal" class="modal">
+    <div class="modal-content">
+        <h2>Edit User</h2>
+
+        <label>Name</label>
+        <input type="text" id="edit-name">
+
+        <label>Email</label>
+        <input type="email" id="edit-email">
+
+        <label>Status</label>
+        <select id="edit-status">
+            <option value="Active">Active</option>
+            <option value="Inactive">Inactive</option>
+        </select>
+
+        <div class="modal-actions">
+            <button id="update-user" class="add-btn">Update</button>
+            <button id="close-edit-modal" class="cancel-btn">Cancel</button>
+        </div>
+    </div>
+</div>
+<!-- Edit User Modal -->                       
+    </main>
+</div>
+<div id="toast"></div>
+<script src="users.js"></script>
+</body>
+</html>
